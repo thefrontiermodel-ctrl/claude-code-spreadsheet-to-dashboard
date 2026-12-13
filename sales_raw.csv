@@ -1,0 +1,508 @@
+Order ID,Order Date,Region,Product,Qty,Sale Amount,Discount,Sales Rep,Channel
+ORD-10281,05/01/2026,N.,Monitor 27in ,3,687.00,,James Okafor,Wholesale
+ORD-10315,2026-11-29,EAST,Laptop Stand  ,9,USD 364.50,10%,Mei Chen,Wholesale
+ORD-10183,12/05/2026,W.,Monitor 27in ,12,USD 2610.60,5%,Mei Chen,Online
+ORD-10025,23/02/2026,N.,Laptop Stand ,5,225.00,,,Wholesale
+ORD-10485,08/09/2026,north,Wireless Mouse,8,179.93,10%,Priya Shah,online
+ORD-10358,Nov 07 2026,north,Mechanical Keyboard  ,8,676.40,5%,Ana Lopez,Online
+ORD-10174,13/08/2026,N.,Mechanical Keyboard,9,801.00,,,Wholesale
+ORD-10156,Mar 16 2026,Nrth,Webcam HD ,1,$59.99,,Mei Chen,Wholesale
+ORD-10158,21-Feb-26,S.,Laptop Stand  ,1,$40.50,10%,Ana Lopez,Wholesale
+ORD-10416,2026-06-06,south,Desk Lamp ,8,243.20,5%,Mei Chen,Wholesale
+ORD-10012,27/02/2026,North,Desk Lamp,5,160.00,,Mei Chen,Retail
+ORD-10050,Aug 27 2026,East,Noise-Cancelling Headphones,12,USD 1609.20,10%,James Okafor,Retail 
+ORD-10413,Jan 10 2026,north,Noise-Cancelling Headphones,10,"1,341.00",10%,,Online
+ORD-10130,Mar 27 2026,Nrth,Monitor 27in ,6,1305.30,5%,,online
+ORD-10088,11/01/2026,South,Wireless Mouse,6,$149.94,,Tom Becker,Retail 
+ORD-10263,07/10/2026,south,Noise-Cancelling Headphones,2,283.10,5%,Ana Lopez,Wholesale
+ORD-10210,2026-11-24,west,Desk Lamp ,10,$304.00,5%,,Wholesale
+ORD-10417,01/02/2026,East,Webcam HD ,7,$419.93,,James Okafor,Retail 
+ORD-10275,May 02 2026,East,Wireless Mouse ,12,284.89,5%,James Okafor,Online
+ORD-10373,2026-11-24,West,Desk Lamp,7,201.60,10%,Ana Lopez,Wholesale
+ORD-10063,10-Sep-26,N.,Monitor 27in ,,$412.20,10%,Mei Chen,Retail 
+ORD-10257,02/09/2026,south,Wireless Mouse,6,134.95,10%,Tom Becker,Retail 
+ORD-10446,2026-11-01,N.,USB-C Hub,6,225.15,5%,Tom Becker,Wholesale
+ORD-10394,10-Oct-26,east ,Laptop Stand ,10,450.00,,,Retail
+ORD-10131,2026-07-06,West,Laptop Stand,1,45.00,,Mei Chen,Online
+ORD-10196,14-Oct-26,South,Mechanical Keyboard,10,801.00,10%,Priya Shah,Retail
+ORD-10305,Feb 18 2026,W.,Noise-Cancelling Headphones  ,11,1639.00,,,Retail
+ORD-10097,30/06/2026,S.,USB-C Hub  ,10,355.50,10%,Mei Chen,Wholesale
+ORD-10154,24-Aug-26,East,Desk Lamp,9,288.00,,Ana Lopez,Wholesale
+ORD-10151,Aug 02 2026,W.,Webcam HD,12,USD 719.88,,,Retail 
+ORD-10216,May 07 2026,East,Webcam HD  ,1,56.99,5%,Tom Becker,Retail
+ORD-10098,2026-02-28,W.,Webcam HD ,,599.90,,Ana Lopez,Wholesale
+ORD-10318,02-May-26,west,Webcam HD ,12,719.88,,,Wholesale
+ORD-10170,17-Jan-26,south,Webcam HD  ,7,USD 419.93,,,Retail 
+ORD-10354,2026-02-16,West,Laptop Stand ,8,324.00,10%,,online
+ORD-10026,16-Sep-26,N.,Monitor 27in,,"$1,145.00",,Ana Lopez,Retail
+ORD-10002,17/02/2026,Nrth,Mechanical Keyboard,4,320.40,10%,Priya Shah,Retail
+ORD-10273,07/01/2026,S.,Noise-Cancelling Headphones,2,283.10,5%,Mei Chen,Wholesale
+ORD-10044,14-Jan-26,South,USB-C Hub,11,412.77,5%,Ana Lopez,Wholesale
+ORD-10427,2026-03-11,West,Noise-Cancelling Headphones  ,7,"$1,043.00",,Priya Shah,Wholesale
+ORD-10448,Oct 14 2026,EAST,USB-C Hub,4,142.20,10%,Tom Becker,Online
+ORD-10443,May 20 2026,south,Noise-Cancelling Headphones ,2,283.10,5%,Ana Lopez,Online
+ORD-10055,Apr 05 2026,East,Mechanical Keyboard,4,338.20,5%,Priya Shah,Retail 
+ORD-10349,29-Jun-26,East,USB-C Hub,7,USD 276.50,,Priya Shah,Online
+ORD-10079,Sep 05 2026,east ,USB-C Hub ,,USD 150.10,5%,Mei Chen,Online
+ORD-10330,21/11/2026,North,Laptop Stand,,USD 225.00,,Priya Shah,Wholesale
+ORD-10426,27/03/2026,Nrth,Noise-Cancelling Headphones  ,5,670.50,10%,Mei Chen,Retail 
+ORD-10269,2026-08-14,East,Monitor 27in,5,"1,145.00",,James Okafor,Retail 
+ORD-10247,Jul 02 2026,East,Noise-Cancelling Headphones,9,USD 1341.00,,Mei Chen,Retail
+ORD-10010,Feb 28 2026,Nrth,Webcam HD,11,659.89,,Tom Becker,Retail 
+ORD-10430,03/08/2026,East,Webcam HD,5,284.95,5%,Ana Lopez,Online
+ORD-10162,08/01/2026,S.,Desk Lamp  ,5,144.00,10%,,Online
+ORD-10138,2026-04-04,north,Laptop Stand ,7,283.50,10%,Tom Becker,Wholesale
+ORD-10056,06/03/2026,east ,Webcam HD  ,1,59.99,,James Okafor,online
+ORD-10432,04/11/2026,East,Wireless Mouse,4,89.96,10%,,Online
+ORD-10067,25-Aug-26,east ,Noise-Cancelling Headphones  ,1,$149.00,,Tom Becker,Wholesale
+ORD-10274,2026-07-30,West,Webcam HD ,7,USD 398.93,5%,,Wholesale
+ORD-10463,Oct 07 2026,West,Desk Lamp  ,1,32.00,,,Retail 
+ORD-10480,2026-08-12,south,Noise-Cancelling Headphones  ,12,"1,788.00",,Ana Lopez,online
+ORD-10419,05-Oct-26,South,Mechanical Keyboard,3,267.00,,Tom Becker,Online
+ORD-10035,08-Oct-26,S.,Wireless Mouse ,5,USD 124.95,,Mei Chen,online
+ORD-10293,02-Nov-26,EAST,Desk Lamp,7,USD 224.00,,,Retail
+ORD-10253,Jun 14 2026,north,Noise-Cancelling Headphones,5,745.00,,James Okafor,Retail 
+ORD-10312,05-Mar-26,South,Monitor 27in,8,USD 1648.80,10%,James Okafor,Retail 
+ORD-10105,29/05/2026,east ,USB-C Hub  ,7,276.50,,Priya Shah,Retail
+ORD-10147,Jul 25 2026,S.,Wireless Mouse ,10,USD 224.91,10%,Ana Lopez,Retail 
+ORD-10078,Oct 07 2026,east ,Laptop Stand  ,2,USD 85.50,5%,Tom Becker,online
+ORD-10064,11-Jan-26,S.,Webcam HD  ,10,$599.90,,James Okafor,online
+ORD-10478,2026-04-22,North,USB-C Hub,8,316.00,,Priya Shah,online
+ORD-10461,2026-03-15,South,Monitor 27in  ,11,USD 2393.05,5%,James Okafor,Retail 
+ORD-10016,23/10/2026,West,Monitor 27in,4,870.20,5%,James Okafor,Online
+ORD-10126,2026-09-03,west,Laptop Stand,3,$135.00,,Ana Lopez,Wholesale
+ORD-10119,26/05/2026,west,USB-C Hub,3,$118.50,,Ana Lopez,Online
+ORD-10291,2026-01-03,EAST,Wireless Mouse,,224.91,,Tom Becker,Retail
+ORD-10240,05/01/2026,EAST,Desk Lamp ,4,USD 128.00,,Tom Becker,Retail 
+ORD-10339,07/09/2026,East,Mechanical Keyboard,2,178.00,,James Okafor,Online
+ORD-10481,2026-01-29,EAST,USB-C Hub ,6,$213.30,10%,James Okafor,Retail
+ORD-10350,23/10/2026,W.,USB-C Hub ,9,355.50,,,Retail 
+ORD-10313,01-Apr-26,N.,Laptop Stand  ,12,$540.00,,Ana Lopez,Wholesale
+ORD-10437,Sep 12 2026,South,Monitor 27in,8,USD 1832.00,,Priya Shah,Retail
+ORD-10005,2026-01-24,south,Mechanical Keyboard ,5,445.00,,Ana Lopez,Retail
+ORD-10072,23-Jan-26,W.,Desk Lamp,12,364.80,5%,Mei Chen,Wholesale
+ORD-10379,14/05/2026,N.,Laptop Stand ,5,225.00,,James Okafor,online
+ORD-10336,2026-04-11,North,Webcam HD  ,12,$719.88,,Mei Chen,Wholesale
+ORD-10198,Feb 24 2026,W.,Laptop Stand  ,5,225.00,,James Okafor,Retail 
+ORD-10219,11/03/2026,South,Noise-Cancelling Headphones,1,$149.00,,,online
+ORD-10335,Jun 19 2026,EAST,Monitor 27in,8,1740.40,5%,Tom Becker,Retail 
+ORD-10278,08/05/2026,EAST,Wireless Mouse ,8,USD 199.92,,Priya Shah,Online
+ORD-10160,2026-09-11,N.,Laptop Stand,12,540.00,,,Retail 
+ORD-10041,Mar 20 2026,W.,Mechanical Keyboard  ,2,$169.10,5%,James Okafor,Retail 
+ORD-10245,27-Oct-26,south,USB-C Hub ,3,118.50,,Tom Becker,online
+ORD-10248,2026-02-18,North,Monitor 27in,2,USD 458.00,,,Online
+ORD-10327,06-Feb-26,W.,Mechanical Keyboard  ,5,422.75,5%,Priya Shah,Retail 
+ORD-10332,Jan 28 2026,North,Monitor 27in ,11,USD 2267.10,10%,Ana Lopez,Retail
+ORD-10169,02-Jan-26,N.,Mechanical Keyboard,10,890.00,,Priya Shah,online
+ORD-10133,08-May-26,W.,USB-C Hub,1,39.50,,Tom Becker,Retail 
+ORD-10301,Nov 28 2026,W.,Laptop Stand,6,270.00,,James Okafor,online
+ORD-10197,2026-08-11,west,Webcam HD ,7,USD 419.93,,Tom Becker,online
+ORD-10164,2026-10-21,S.,Wireless Mouse,5,$124.95,,Mei Chen,Wholesale
+ORD-10305,Feb 18 2026,W.,Noise-Cancelling Headphones  ,11,1639.00,,,Retail
+ORD-10403,Oct 20 2026,West,Laptop Stand,2,$90.00,,Ana Lopez,Online
+ORD-10188,2026-02-17,W.,Noise-Cancelling Headphones,7,990.85,5%,James Okafor,Wholesale
+ORD-10341,Sep 22 2026,west,Webcam HD  ,7,419.93,,Tom Becker,online
+ORD-10279,04/05/2026,west,Desk Lamp ,8,230.40,10%,,Online
+ORD-10080,07/11/2026,east ,Monitor 27in,5,"$1,145.00",,,Online
+ORD-10285,Jul 27 2026,S.,Noise-Cancelling Headphones,12,USD 1788.00,,,Wholesale
+ORD-10367,18/05/2026,EAST,Monitor 27in  ,10,"2,290.00",,James Okafor,Wholesale
+ORD-10153,30/07/2026,S.,Monitor 27in ,12,USD 2748.00,,Ana Lopez,Retail
+ORD-10433,2026-10-23,Nrth,Webcam HD,6,359.94,,,Retail 
+ORD-10464,24/05/2026,Nrth,Monitor 27in,9,"2,061.00",,Ana Lopez,Retail 
+ORD-10378,Apr 01 2026,west,Monitor 27in  ,11,2267.10,10%,Ana Lopez,online
+ORD-10185,22-Aug-26,West,Desk Lamp,1,USD 28.80,10%,,Retail 
+ORD-10299,Mar 18 2026,north,USB-C Hub  ,9,355.50,,Priya Shah,Online
+ORD-10371,Jul 04 2026,East,Desk Lamp  ,9,$259.20,10%,,Retail 
+ORD-10048,2026-02-22,N.,Webcam HD  ,11,593.90,10%,Ana Lopez,Online
+ORD-10262,29-Jun-26,Nrth,Webcam HD  ,2,USD 119.98,,James Okafor,Wholesale
+ORD-10200,22-Oct-26,EAST,Mechanical Keyboard,6,$507.30,5%,Mei Chen,Retail
+ORD-10145,13-Sep-26,Nrth,Webcam HD,8,479.92,,,Wholesale
+ORD-10287,Jun 21 2026,south,USB-C Hub ,4,158.00,,Priya Shah,online
+ORD-10022,Oct 24 2026,west,Wireless Mouse,10,249.90,,James Okafor,Retail
+ORD-10040,Sep 06 2026,north,Mechanical Keyboard ,5,422.75,5%,Tom Becker,online
+ORD-10364,Sep 04 2026,west,Desk Lamp,10,320.00,,Mei Chen,Retail
+ORD-10115,2026-04-26,east ,Laptop Stand,3,$135.00,,Tom Becker,Retail
+ORD-10412,06/06/2026,east ,Monitor 27in,8,"1,832.00",,Mei Chen,Retail
+ORD-10428,2026-06-15,Nrth,Laptop Stand ,12,USD 540.00,,Mei Chen,Retail 
+ORD-10271,15/09/2026,South,Laptop Stand,2,USD 85.50,5%,,online
+ORD-10059,2026-08-15,east ,Webcam HD,10,$569.90,5%,Ana Lopez,Online
+ORD-10303,02-Aug-26,south,Monitor 27in,10,"$2,175.50",5%,James Okafor,Online
+ORD-10178,19/06/2026,North,USB-C Hub ,8,316.00,,Tom Becker,Retail 
+ORD-10084,25/02/2026,east ,Mechanical Keyboard,8,USD 712.00,,Ana Lopez,online
+ORD-10343,28/02/2026,W.,Monitor 27in,11,USD 2393.05,5%,,Online
+ORD-10445,17/06/2026,S.,Laptop Stand,2,81.00,10%,,Online
+ORD-10203,2026-08-03,north,Wireless Mouse ,6,134.95,10%,,online
+ORD-10150,25-Mar-26,east ,Noise-Cancelling Headphones ,10,1490.00,,,Online
+ORD-10372,31-Mar-26,West,Webcam HD  ,6,USD 359.94,,Tom Becker,Retail
+ORD-10140,2026-10-25,East,Laptop Stand,3,121.50,10%,Mei Chen,online
+ORD-10206,28-Jun-26,south,Webcam HD  ,6,USD 341.94,5%,Ana Lopez,Online
+ORD-10435,Feb 03 2026,N.,Webcam HD  ,8,$479.92,,Priya Shah,Retail 
+ORD-10171,10/03/2026,W.,Desk Lamp,2,64.00,,James Okafor,Retail 
+ORD-10195,Sep 20 2026,North,Noise-Cancelling Headphones ,2,298.00,,James Okafor,Online
+ORD-10294,2026-03-09,south,Mechanical Keyboard,12,"1,068.00",,Mei Chen,Online
+ORD-10387,24/09/2026,EAST,USB-C Hub,5,$187.62,5%,Tom Becker,online
+ORD-10194,Feb 24 2026,west,USB-C Hub,1,$39.50,,Mei Chen,Retail 
+ORD-10452,06-Jul-26,EAST,Noise-Cancelling Headphones,3,447.00,,James Okafor,Retail
+ORD-10034,17/06/2026,south,Noise-Cancelling Headphones  ,12,"$1,788.00",,Ana Lopez,online
+ORD-10201,09-Oct-26,south,Wireless Mouse,12,USD 284.89,5%,Tom Becker,Wholesale
+ORD-10404,Oct 20 2026,Nrth,Noise-Cancelling Headphones,10,1490.00,,Ana Lopez,Online
+ORD-10431,23-Aug-26,north,Monitor 27in,8,USD 1648.80,10%,James Okafor,Online
+ORD-10006,17/05/2026,south,USB-C Hub  ,10,$395.00,,Priya Shah,Retail
+ORD-10134,2026-05-27,south,Monitor 27in,4,USD 916.00,,,Wholesale
+ORD-10205,2026-09-14,west,Laptop Stand  ,6,270.00,,,Retail
+ORD-10039,14-Oct-26,West,Desk Lamp  ,8,$230.40,10%,Ana Lopez,Retail 
+ORD-10128,05-Mar-26,west,Desk Lamp,7,USD 212.80,5%,Mei Chen,Wholesale
+ORD-10398,21/02/2026,S.,Mechanical Keyboard,9,$760.95,5%,Mei Chen,online
+ORD-10252,2026-03-12,south,Noise-Cancelling Headphones ,4,USD 536.40,10%,Mei Chen,Retail 
+ORD-10311,07/04/2026,W.,USB-C Hub ,7,USD 276.50,,,Retail 
+ORD-10411,2026-04-13,north,Desk Lamp,3,96.00,,,Online
+ORD-10363,16/04/2026,East,Mechanical Keyboard,4,USD 356.00,,Mei Chen,Online
+ORD-10472,2026-11-30,EAST,Webcam HD  ,6,$359.94,,Mei Chen,Retail
+ORD-10444,14-Apr-26,north,USB-C Hub,8,USD 284.40,10%,Mei Chen,Wholesale
+ORD-10428,2026-06-15,Nrth,Laptop Stand ,12,USD 540.00,,Mei Chen,Retail 
+ORD-10101,Aug 06 2026,West,Monitor 27in,10,2175.50,5%,,Retail 
+ORD-10440,23-Jun-26,South,Monitor 27in  ,8,"1,832.00",,James Okafor,Online
+ORD-10290,20-Aug-26,South,Webcam HD,4,USD 239.96,,James Okafor,online
+ORD-10383,06-Apr-26,S.,USB-C Hub,5,$197.50,,,Retail
+ORD-10415,20/02/2026,north,Desk Lamp  ,8,230.40,10%,,Retail 
+ORD-10207,28/02/2026,S.,Wireless Mouse,6,149.94,,James Okafor,Retail
+ORD-10258,Mar 14 2026,Nrth,USB-C Hub,9,355.50,,Tom Becker,online
+ORD-10217,29/10/2026,W.,Desk Lamp,12,$345.60,10%,Mei Chen,Wholesale
+ORD-10323,Nov 13 2026,Nrth,Monitor 27in,9,"$2,061.00",,,Wholesale
+ORD-10345,16/10/2026,Nrth,Wireless Mouse  ,12,$299.88,,James Okafor,Retail 
+ORD-10346,15/03/2026,east ,Laptop Stand ,10,405.00,10%,James Okafor,Retail
+ORD-10137,27/09/2026,N.,Noise-Cancelling Headphones,7,938.70,10%,Mei Chen,Retail 
+ORD-10370,23/07/2026,N.,USB-C Hub  ,12,474.00,,Ana Lopez,Wholesale
+ORD-10032,2026-08-11,west,Desk Lamp,12,USD 384.00,,,Retail 
+ORD-10135,Jun 27 2026,East,USB-C Hub,9,$319.95,10%,Tom Becker,Retail
+ORD-10389,Feb 15 2026,North,Mechanical Keyboard,3,$253.65,5%,Priya Shah,Retail
+ORD-10479,18/03/2026,east ,Wireless Mouse ,1,23.74,5%,James Okafor,online
+ORD-10116,03-Apr-26,N.,Laptop Stand,12,513.00,5%,James Okafor,Retail
+ORD-10059,2026-08-15,east ,Webcam HD,10,$569.90,5%,Ana Lopez,Online
+ORD-10096,Oct 28 2026,W.,Desk Lamp  ,11,352.00,,Mei Chen,Wholesale
+ORD-10329,15/07/2026,W.,Noise-Cancelling Headphones,11,USD 1639.00,,Mei Chen,Wholesale
+ORD-10222,11/09/2026,east ,Webcam HD  ,6,359.94,,,online
+ORD-10410,14/06/2026,EAST,Desk Lamp  ,10,USD 320.00,,,Retail
+ORD-10109,May 21 2026,Nrth,Wireless Mouse  ,,134.95,10%,Priya Shah,Online
+ORD-10175,02-May-26,south,Webcam HD ,3,$161.97,10%,James Okafor,Retail 
+ORD-10385,06-Oct-26,East,Monitor 27in,3,$687.00,,James Okafor,Retail
+ORD-10475,03/11/2026,Nrth,USB-C Hub,12,$474.00,,James Okafor,Online
+ORD-10377,Sep 27 2026,EAST,Laptop Stand  ,1,45.00,,Tom Becker,Retail 
+ORD-10265,16/01/2026,West,Noise-Cancelling Headphones,11,"$1,639.00",,Mei Chen,Retail 
+ORD-10400,Aug 15 2026,EAST,Desk Lamp  ,6,172.80,10%,Mei Chen,Retail 
+ORD-10191,Jul 19 2026,North,Desk Lamp,7,224.00,,Mei Chen,Retail 
+ORD-10234,2026-05-06,west,USB-C Hub,7,$276.50,,Tom Becker,online
+ORD-10180,Nov 06 2026,EAST,Mechanical Keyboard  ,7,623.00,,Ana Lopez,Retail 
+ORD-10149,21-Jan-26,east ,Wireless Mouse  ,1,$24.99,,Mei Chen,Wholesale
+ORD-10288,28-Jan-26,N.,USB-C Hub  ,8,$316.00,,Tom Becker,Wholesale
+ORD-10227,2026-03-12,north,Noise-Cancelling Headphones  ,3,$447.00,,Tom Becker,online
+ORD-10270,27-Apr-26,W.,Wireless Mouse,7,157.44,10%,,Online
+ORD-10359,20-Sep-26,EAST,Webcam HD  ,9,485.92,10%,James Okafor,online
+ORD-10030,24/04/2026,East,Mechanical Keyboard,8,USD 712.00,,Priya Shah,Wholesale
+ORD-10302,22/08/2026,West,Webcam HD,7,398.93,5%,Tom Becker,Online
+ORD-10033,Apr 11 2026,east ,Desk Lamp,7,224.00,,,online
+ORD-10369,18-Mar-26,West,Monitor 27in ,1,229.00,,Mei Chen,Online
+ORD-10036,2026-03-28,East,USB-C Hub ,5,$177.75,10%,Priya Shah,Retail
+ORD-10053,18-Aug-26,S.,Wireless Mouse,2,49.98,,Mei Chen,Wholesale
+ORD-10340,Jan 21 2026,east ,Desk Lamp,2,USD 57.60,10%,,Online
+ORD-10182,Oct 11 2026,South,Noise-Cancelling Headphones  ,5,$745.00,,,Wholesale
+ORD-10308,2026-01-10,North,USB-C Hub ,7,$262.68,5%,James Okafor,Wholesale
+ORD-10420,Jun 13 2026,West,Noise-Cancelling Headphones,7,"$1,043.00",,,Retail 
+ORD-10449,09/06/2026,North,Desk Lamp  ,9,273.60,5%,Priya Shah,Online
+ORD-10326,11-Aug-26,N.,USB-C Hub,12,474.00,,Ana Lopez,Retail 
+ORD-10166,03-Oct-26,N.,Mechanical Keyboard,4,320.40,10%,Mei Chen,Retail 
+ORD-10309,06-Jul-26,east ,Wireless Mouse ,4,94.96,5%,,Retail
+ORD-10450,Aug 07 2026,west,Noise-Cancelling Headphones ,3,402.30,10%,James Okafor,Retail 
+ORD-10219,11/03/2026,South,Noise-Cancelling Headphones,1,$149.00,,,online
+ORD-10011,24/02/2026,south,Webcam HD,11,593.90,10%,James Okafor,Online
+ORD-10230,03-May-26,S.,Monitor 27in,7,1603.00,,Ana Lopez,Retail
+ORD-10120,01/08/2026,EAST,Wireless Mouse,7,157.44,10%,Priya Shah,Wholesale
+ORD-10378,Apr 01 2026,west,Monitor 27in  ,11,2267.10,10%,Ana Lopez,online
+ORD-10348,02-Mar-26,Nrth,USB-C Hub ,8,USD 316.00,,James Okafor,online
+ORD-10029,01-Apr-26,east ,Noise-Cancelling Headphones,1,149.00,,Priya Shah,online
+ORD-10014,2026-08-13,south,Monitor 27in,2,$458.00,,Priya Shah,Online
+ORD-10094,Apr 21 2026,west,Noise-Cancelling Headphones  ,8,1192.00,,Ana Lopez,Wholesale
+ORD-10173,2026-11-11,North,Wireless Mouse  ,4,99.96,,Priya Shah,online
+ORD-10132,Nov 06 2026,EAST,Laptop Stand,11,470.25,5%,,Wholesale
+ORD-10375,2026-02-10,North,Mechanical Keyboard  ,3,253.65,5%,Mei Chen,Online
+ORD-10189,17/10/2026,S.,USB-C Hub  ,9,355.50,,Ana Lopez,Retail 
+ORD-10267,31/05/2026,north,Monitor 27in ,4,USD 916.00,,Ana Lopez,online
+ORD-10226,2026-03-03,West,Noise-Cancelling Headphones  ,12,1788.00,,Ana Lopez,Wholesale
+ORD-10159,2026-05-27,South,Wireless Mouse  ,2,$44.98,10%,Priya Shah,online
+ORD-10289,2026-07-29,south,Monitor 27in ,3,$687.00,,Priya Shah,Online
+ORD-10319,14/04/2026,south,Monitor 27in  ,4,916.00,,Tom Becker,Retail 
+ORD-10283,2026-05-25,west,Webcam HD ,11,659.89,,,Wholesale
+ORD-10380,2026-06-03,S.,Wireless Mouse ,7,USD 174.93,,Tom Becker,online
+ORD-10204,Jun 19 2026,north,Noise-Cancelling Headphones,2,USD 298.00,,,Retail 
+ORD-10148,Nov 09 2026,west,USB-C Hub ,3,$118.50,,James Okafor,Retail 
+ORD-10333,01/05/2026,N.,USB-C Hub  ,5,177.75,10%,Tom Becker,Retail 
+ORD-10266,2026-05-16,Nrth,Webcam HD  ,5,299.95,,,Online
+ORD-10423,2026-07-31,South,Mechanical Keyboard  ,12,USD 1068.00,,James Okafor,Retail
+ORD-10325,2026-06-14,north,USB-C Hub,2,USD 79.00,,Tom Becker,Retail 
+ORD-10353,28/04/2026,Nrth,Monitor 27in ,12,2748.00,,,Online
+ORD-10316,05-Aug-26,north,Wireless Mouse,9,$224.91,,Tom Becker,Wholesale
+ORD-10076,03-Jul-26,S.,Desk Lamp,7,224.00,,James Okafor,Retail 
+ORD-10307,26-Nov-26,Nrth,Noise-Cancelling Headphones  ,7,USD 1043.00,,Priya Shah,online
+ORD-10136,02-May-26,east ,Monitor 27in,1,229.00,,James Okafor,online
+ORD-10086,03-Aug-26,west,Laptop Stand,7,$315.00,,Tom Becker,Wholesale
+ORD-10177,2026-04-26,W.,Webcam HD  ,12,$719.88,,Ana Lopez,Retail
+ORD-10229,2026-05-22,east ,USB-C Hub ,4,$142.20,10%,Ana Lopez,Online
+ORD-10418,10-Nov-26,south,Mechanical Keyboard ,7,$623.00,,Tom Becker,Retail 
+ORD-10019,2026-04-20,west,Noise-Cancelling Headphones ,1,USD 149.00,,,Retail 
+ORD-10161,Sep 26 2026,West,Monitor 27in,3,USD 618.30,10%,,Retail
+ORD-10221,2026-07-08,Nrth,Monitor 27in ,8,USD 1832.00,,James Okafor,Retail
+ORD-10001,24/11/2026,South,USB-C Hub,1,39.50,,Priya Shah,Online
+ORD-10163,2026-04-05,south,Laptop Stand  ,8,360.00,,Ana Lopez,Retail 
+ORD-10181,12/09/2026,EAST,Monitor 27in ,2,$435.10,5%,Priya Shah,Wholesale
+ORD-10261,2026-02-09,S.,Mechanical Keyboard ,6,534.00,,,Online
+ORD-10483,Oct 31 2026,Nrth,Mechanical Keyboard  ,8,676.40,5%,,Online
+ORD-10095,2026-07-11,North,Laptop Stand,11,470.25,5%,Mei Chen,Online
+ORD-10208,2026-07-27,W.,Laptop Stand,3,USD 128.25,5%,,Retail
+ORD-10173,2026-11-11,North,Wireless Mouse  ,4,99.96,,Priya Shah,online
+ORD-10408,24/07/2026,West,Webcam HD  ,2,USD 113.98,5%,Mei Chen,Retail
+ORD-10342,26/03/2026,East,Mechanical Keyboard,2,160.20,10%,James Okafor,Wholesale
+ORD-10013,07-Mar-26,East,Monitor 27in,9,USD 2061.00,,,Wholesale
+ORD-10236,26-Sep-26,Nrth,USB-C Hub ,5,$177.75,10%,Ana Lopez,Online
+ORD-10083,Jul 23 2026,North,Desk Lamp  ,2,60.80,5%,,Wholesale
+ORD-10157,15/10/2026,South,Webcam HD,3,179.97,,Ana Lopez,online
+ORD-10282,24-Aug-26,east ,Webcam HD,,227.96,5%,Mei Chen,Retail 
+ORD-10466,2026-06-05,S.,Webcam HD ,1,56.99,5%,Priya Shah,Retail
+ORD-10047,2026-03-27,N.,USB-C Hub  ,3,$118.50,,,Retail
+ORD-10438,Nov 12 2026,east ,Noise-Cancelling Headphones,,"$1,043.00",,Ana Lopez,Online
+ORD-10465,Jan 06 2026,west,Monitor 27in ,8,"1,648.80",10%,Priya Shah,Retail 
+ORD-10457,Nov 22 2026,west,Wireless Mouse  ,3,74.97,,,Wholesale
+ORD-10068,13/08/2026,south,Monitor 27in,2,458.00,,Priya Shah,online
+ORD-10112,Jul 29 2026,North,Desk Lamp ,11,USD 316.80,10%,,Retail 
+ORD-10209,16/04/2026,N.,Webcam HD ,12,719.88,,James Okafor,Retail 
+ORD-10007,17/01/2026,N.,Desk Lamp,7,USD 224.00,,,online
+ORD-10043,06/09/2026,west,Wireless Mouse,7,174.93,,Mei Chen,Retail 
+ORD-10124,13-Feb-26,Nrth,Desk Lamp,2,57.60,10%,Priya Shah,Wholesale
+ORD-10254,03/07/2026,south,Mechanical Keyboard,3,$267.00,,James Okafor,Wholesale
+ORD-10232,23-Jul-26,W.,Webcam HD  ,11,$593.90,10%,Ana Lopez,Online
+ORD-10484,22-Jun-26,S.,Wireless Mouse,7,$174.93,,Priya Shah,Retail
+ORD-10246,07/06/2026,N.,Monitor 27in,5,"1,145.00",,,Retail
+ORD-10202,04-May-26,West,Webcam HD  ,11,USD 659.89,,Mei Chen,Retail 
+ORD-10416,2026-06-06,south,Desk Lamp ,8,243.20,5%,Mei Chen,Wholesale
+ORD-10218,Sep 30 2026,S.,Webcam HD ,10,539.91,10%,Mei Chen,Online
+ORD-10018,2026-08-25,North,Mechanical Keyboard,2,$169.10,5%,James Okafor,online
+ORD-10259,Nov 24 2026,South,Monitor 27in,11,"2,519.00",,,Online
+ORD-10241,06/05/2026,N.,Laptop Stand,1,42.75,5%,James Okafor,Wholesale
+ORD-10476,Nov 24 2026,East,Monitor 27in,5,1087.75,5%,Ana Lopez,Online
+ORD-10381,13/07/2026,W.,Mechanical Keyboard ,5,445.00,,Priya Shah,Retail
+ORD-10453,2026-05-25,south,Desk Lamp,10,288.00,10%,Mei Chen,online
+ORD-10421,12/11/2026,South,Webcam HD,10,USD 539.91,10%,Mei Chen,online
+ORD-10468,17-Aug-26,South,Desk Lamp,3,96.00,,Mei Chen,Retail
+ORD-10114,2026-03-07,EAST,USB-C Hub ,11,$412.77,5%,James Okafor,Retail
+ORD-10386,18-Jan-26,south,Mechanical Keyboard ,8,$712.00,,Priya Shah,Retail 
+ORD-10168,29-Jan-26,W.,Monitor 27in,3,618.30,10%,James Okafor,Wholesale
+ORD-10477,13-May-26,north,Webcam HD  ,3,USD 170.97,5%,Mei Chen,online
+ORD-10127,2026-09-21,east ,Noise-Cancelling Headphones,9,1273.95,5%,Ana Lopez,Wholesale
+ORD-10220,08-Sep-26,west,Laptop Stand,10,450.00,,,Wholesale
+ORD-10008,15-Mar-26,east ,Webcam HD  ,3,$179.97,,Priya Shah,Online
+ORD-10143,Mar 08 2026,north,Desk Lamp  ,9,USD 259.20,10%,Priya Shah,Online
+ORD-10237,2026-10-21,North,USB-C Hub,4,142.20,10%,Tom Becker,Retail
+ORD-10397,2026-07-04,east ,Noise-Cancelling Headphones,6,894.00,,Mei Chen,Online
+ORD-10303,02-Aug-26,south,Monitor 27in,10,"$2,175.50",5%,James Okafor,Online
+ORD-10393,14/07/2026,EAST,Laptop Stand,1,USD 40.50,10%,,online
+ORD-10251,Aug 17 2026,south,Laptop Stand  ,1,USD 40.50,10%,Ana Lopez,online
+ORD-10441,24/09/2026,N.,Webcam HD ,10,$599.90,,Priya Shah,Wholesale
+ORD-10439,2026-06-07,East,Webcam HD ,9,485.92,10%,Tom Becker,Wholesale
+ORD-10045,14-Jul-26,North,Webcam HD,7,419.93,,Priya Shah,Online
+ORD-10361,Sep 22 2026,South,Wireless Mouse  ,12,299.88,,Tom Becker,online
+ORD-10482,2026-06-03,W.,Noise-Cancelling Headphones  ,2,$298.00,,,Online
+ORD-10296,Apr 16 2026,north,Wireless Mouse  ,5,118.70,5%,Mei Chen,Online
+ORD-10320,Mar 03 2026,East,Noise-Cancelling Headphones,1,141.55,5%,,online
+ORD-10206,28-Jun-26,south,Webcam HD  ,6,USD 341.94,5%,Ana Lopez,Online
+ORD-10376,23-Feb-26,N.,Webcam HD,10,599.90,,Tom Becker,Retail
+ORD-10310,2026-01-02,East,Desk Lamp,6,USD 192.00,,Mei Chen,Retail
+ORD-10152,2026-07-14,north,Laptop Stand,11,USD 495.00,,,Retail
+ORD-10352,Apr 02 2026,west,Desk Lamp ,9,USD 259.20,10%,,Online
+ORD-10176,11-Sep-26,EAST,Wireless Mouse,6,$142.44,5%,James Okafor,Retail
+ORD-10088,11/01/2026,South,Wireless Mouse,6,$149.94,,Tom Becker,Retail 
+ORD-10365,Jan 28 2026,Nrth,Noise-Cancelling Headphones,8,1072.80,10%,James Okafor,Wholesale
+ORD-10337,06-Oct-26,East,Monitor 27in ,11,2519.00,,Mei Chen,Online
+ORD-10239,27-Jan-26,North,Laptop Stand  ,4,162.00,10%,Mei Chen,online
+ORD-10360,2026-10-28,EAST,Wireless Mouse,8,$199.92,,James Okafor,Wholesale
+ORD-10405,Oct 23 2026,EAST,Noise-Cancelling Headphones  ,2,298.00,,Tom Becker,Retail 
+ORD-10144,29/05/2026,south,Noise-Cancelling Headphones ,10,"$1,415.50",5%,Mei Chen,online
+ORD-10031,2026-06-29,East,Noise-Cancelling Headphones ,11,"1,475.10",10%,,Retail 
+ORD-10292,Jun 26 2026,West,Webcam HD,3,179.97,,James Okafor,Retail 
+ORD-10017,2026-11-27,East,USB-C Hub,1,USD 37.52,5%,Tom Becker,Wholesale
+ORD-10066,Jul 25 2026,EAST,Wireless Mouse,8,USD 199.92,,Priya Shah,Retail 
+ORD-10384,25-Jun-26,east ,Noise-Cancelling Headphones,5,$707.75,5%,James Okafor,Online
+ORD-10104,2026-02-06,west,Noise-Cancelling Headphones,12,USD 1788.00,,,online
+ORD-10442,12/07/2026,W.,Laptop Stand,10,405.00,10%,Ana Lopez,Online
+ORD-10184,26-Sep-26,north,Wireless Mouse,2,$49.98,,,Retail 
+ORD-10471,Aug 11 2026,W.,Wireless Mouse,5,118.70,5%,James Okafor,Retail 
+ORD-10425,2026-09-23,West,Noise-Cancelling Headphones ,12,"1,788.00",,Ana Lopez,online
+ORD-10235,Jun 27 2026,S.,Webcam HD,3,179.97,,James Okafor,Wholesale
+ORD-10070,Mar 11 2026,East,USB-C Hub ,5,USD 187.62,5%,James Okafor,Retail 
+ORD-10192,23-Jul-26,West,Desk Lamp ,1,USD 32.00,,,Retail 
+ORD-10199,11-Mar-26,south,Webcam HD,6,323.95,10%,,online
+ORD-10460,19-Apr-26,south,Laptop Stand  ,8,$360.00,,Priya Shah,Online
+ORD-10382,Mar 11 2026,W.,Webcam HD  ,2,113.98,5%,Mei Chen,Online
+ORD-10436,19-Nov-26,east ,USB-C Hub ,8,284.40,10%,Mei Chen,Retail 
+ORD-10111,25/06/2026,Nrth,USB-C Hub  ,9,$355.50,,Ana Lopez,online
+ORD-10075,27-Apr-26,north,USB-C Hub ,7,276.50,,Priya Shah,Wholesale
+ORD-10224,2026-05-21,EAST,USB-C Hub,11,434.50,,Tom Becker,online
+ORD-10391,21-Jan-26,East,Monitor 27in,12,"2,610.60",5%,Ana Lopez,Retail 
+ORD-10374,06-Nov-26,EAST,Noise-Cancelling Headphones,5,707.75,5%,Tom Becker,Wholesale
+ORD-10300,31-Mar-26,east ,Wireless Mouse,5,124.95,,,Retail
+ORD-10242,23-Feb-26,West,Mechanical Keyboard,9,801.00,,,Retail
+ORD-10038,2026-04-23,W.,Laptop Stand,12,486.00,10%,James Okafor,Retail 
+ORD-10409,15-Oct-26,EAST,Mechanical Keyboard,4,USD 356.00,,Ana Lopez,Retail
+ORD-10469,11/09/2026,West,Noise-Cancelling Headphones ,7,"1,043.00",,Priya Shah,Online
+ORD-10103,17/06/2026,West,USB-C Hub  ,1,$37.52,5%,,Wholesale
+ORD-10212,03/08/2026,west,Laptop Stand,10,USD 427.50,5%,Tom Becker,Wholesale
+ORD-10122,2026-04-21,west,Laptop Stand,9,364.50,10%,,Retail 
+ORD-10051,Nov 09 2026,West,Noise-Cancelling Headphones  ,6,894.00,,Mei Chen,Wholesale
+ORD-10117,Oct 01 2026,S.,Mechanical Keyboard  ,5,422.75,5%,Mei Chen,Retail 
+ORD-10458,11-Aug-26,north,Desk Lamp ,2,57.60,10%,,Retail 
+ORD-10057,14-Aug-26,East,Desk Lamp,3,96.00,,,Online
+ORD-10118,Aug 03 2026,South,Laptop Stand  ,4,162.00,10%,Mei Chen,Online
+ORD-10366,2026-01-05,west,Wireless Mouse ,11,274.89,,Ana Lopez,Retail
+ORD-10347,25/02/2026,W.,Wireless Mouse,4,89.96,10%,Mei Chen,Retail 
+ORD-10102,2026-09-07,West,Webcam HD,1,$59.99,,Ana Lopez,Wholesale
+ORD-10422,29-Nov-26,West,Desk Lamp,3,91.20,5%,Priya Shah,Wholesale
+ORD-10167,2026-04-14,W.,Laptop Stand,3,USD 135.00,,Mei Chen,online
+ORD-10297,25/05/2026,south,USB-C Hub,2,USD 75.05,5%,Priya Shah,Retail 
+ORD-10456,01-Apr-26,N.,Webcam HD  ,7,419.93,,Tom Becker,Retail 
+ORD-10228,12/11/2026,North,Monitor 27in  ,4,USD 916.00,,Tom Becker,Retail
+ORD-10419,05-Oct-26,South,Mechanical Keyboard,3,267.00,,Tom Becker,Online
+ORD-10037,01-Sep-26,south,USB-C Hub  ,8,300.20,5%,Priya Shah,online
+ORD-10060,22/03/2026,North,Mechanical Keyboard  ,3,USD 240.30,10%,Tom Becker,Wholesale
+ORD-10264,23/02/2026,W.,USB-C Hub,6,237.00,,Mei Chen,online
+ORD-10249,26/10/2026,Nrth,Webcam HD,2,119.98,,James Okafor,Online
+ORD-10015,Nov 20 2026,North,Wireless Mouse,4,USD 99.96,,Tom Becker,Retail 
+ORD-10467,Sep 16 2026,south,USB-C Hub ,,197.50,,Mei Chen,Retail
+ORD-10113,Mar 18 2026,south,Desk Lamp  ,2,57.60,10%,James Okafor,Wholesale
+ORD-10276,Apr 27 2026,east ,Laptop Stand  ,5,213.75,5%,Tom Becker,online
+ORD-10027,2026-08-15,north,Noise-Cancelling Headphones,9,"$1,341.00",,Priya Shah,Wholesale
+ORD-10054,Aug 06 2026,EAST,Desk Lamp,6,$182.40,5%,,Retail 
+ORD-10410,14/06/2026,EAST,Desk Lamp  ,10,USD 320.00,,,Retail
+ORD-10233,19-Sep-26,east ,Mechanical Keyboard,3,USD 240.30,10%,Tom Becker,Online
+ORD-10316,05-Aug-26,north,Wireless Mouse,9,$224.91,,Tom Becker,Wholesale
+ORD-10055,Apr 05 2026,East,Mechanical Keyboard,4,338.20,5%,Priya Shah,Retail 
+ORD-10129,Feb 12 2026,south,Noise-Cancelling Headphones,2,283.10,5%,Mei Chen,online
+ORD-10223,2026-01-09,west,USB-C Hub,3,$112.57,5%,Ana Lopez,Retail
+ORD-10108,Apr 01 2026,W.,Monitor 27in ,8,1648.80,10%,,Wholesale
+ORD-10454,25/07/2026,south,Noise-Cancelling Headphones  ,4,$536.40,10%,Mei Chen,online
+ORD-10187,01-Jul-26,EAST,Webcam HD,7,$419.93,,Priya Shah,Online
+ORD-10331,18/04/2026,South,Desk Lamp,4,121.60,5%,Tom Becker,Retail 
+ORD-10402,23/09/2026,East,Laptop Stand ,,225.00,,Mei Chen,Retail 
+ORD-10023,2026-11-27,Nrth,Webcam HD,8,$479.92,,Tom Becker,Wholesale
+ORD-10344,07/03/2026,North,Laptop Stand,3,$121.50,10%,James Okafor,Retail 
+ORD-10082,Jul 07 2026,W.,Webcam HD ,3,USD 179.97,,Tom Becker,Retail
+ORD-10091,2026-10-31,S.,USB-C Hub ,8,284.40,10%,James Okafor,online
+ORD-10255,Mar 30 2026,east ,Laptop Stand,4,162.00,10%,Mei Chen,Retail
+ORD-10243,2026-09-24,W.,Noise-Cancelling Headphones,12,USD 1788.00,,Mei Chen,Online
+ORD-10348,02-Mar-26,Nrth,USB-C Hub ,8,USD 316.00,,James Okafor,online
+ORD-10077,04-May-26,S.,Monitor 27in ,10,2290.00,,James Okafor,Wholesale
+ORD-10058,19/03/2026,North,Laptop Stand  ,10,$450.00,,James Okafor,online
+ORD-10100,2026-03-22,north,Desk Lamp,5,160.00,,Ana Lopez,online
+ORD-10028,2026-07-06,south,Wireless Mouse  ,6,$149.94,,Tom Becker,Retail
+ORD-10142,22/03/2026,west,Monitor 27in,7,"1,522.85",5%,Ana Lopez,online
+ORD-10107,29/09/2026,South,Mechanical Keyboard,6,$534.00,,,Online
+ORD-10338,03/05/2026,West,Laptop Stand,9,USD 405.00,,Priya Shah,Retail
+ORD-10321,Mar 21 2026,Nrth,Wireless Mouse ,3,74.97,,Tom Becker,Retail 
+ORD-10395,02/04/2026,West,Wireless Mouse,4,USD 99.96,,Mei Chen,Retail 
+ORD-10238,19-Jan-26,S.,Noise-Cancelling Headphones ,4,596.00,,Priya Shah,Retail 
+ORD-10113,Mar 18 2026,south,Desk Lamp  ,2,57.60,10%,James Okafor,Wholesale
+ORD-10260,Oct 21 2026,S.,Noise-Cancelling Headphones,10,1490.00,,Tom Becker,Wholesale
+ORD-10277,2026-09-06,south,Desk Lamp  ,1,28.80,10%,Tom Becker,Online
+ORD-10390,07-Sep-26,east ,Mechanical Keyboard,,USD 480.60,10%,Tom Becker,Wholesale
+ORD-10186,21/05/2026,West,Webcam HD,1,$53.99,10%,Mei Chen,Wholesale
+ORD-10317,2026-05-09,south,Laptop Stand  ,1,$45.00,,Mei Chen,online
+ORD-10049,04-Aug-26,east ,Monitor 27in,2,435.10,5%,Mei Chen,online
+ORD-10272,2026-04-14,East,Laptop Stand  ,10,450.00,,Mei Chen,online
+ORD-10061,25/05/2026,EAST,Monitor 27in,2,$458.00,,Tom Becker,Online
+ORD-10099,2026-06-29,West,Wireless Mouse,3,$74.97,,James Okafor,Wholesale
+ORD-10121,16/03/2026,W.,Laptop Stand  ,1,45.00,,Priya Shah,Wholesale
+ORD-10286,Sep 17 2026,South,Webcam HD  ,3,161.97,10%,Mei Chen,Retail
+ORD-10003,Aug 05 2026,South,Desk Lamp,5,160.00,,Mei Chen,Wholesale
+ORD-10215,Sep 11 2026,east ,USB-C Hub,10,USD 395.00,,James Okafor,Online
+ORD-10179,Oct 14 2026,East,Mechanical Keyboard,8,712.00,,James Okafor,Retail
+ORD-10155,Apr 17 2026,EAST,Monitor 27in,6,USD 1305.30,5%,James Okafor,Wholesale
+ORD-10401,20-Apr-26,EAST,Noise-Cancelling Headphones  ,,1341.00,,Mei Chen,Online
+ORD-10424,Aug 07 2026,west,Noise-Cancelling Headphones,1,USD 134.10,10%,Priya Shah,Retail
+ORD-10322,2026-02-04,west,Laptop Stand,7,283.50,10%,Ana Lopez,Retail
+ORD-10459,03-Jul-26,S.,USB-C Hub  ,5,USD 197.50,,James Okafor,Retail 
+ORD-10470,27-Mar-26,east ,Monitor 27in,7,USD 1522.85,5%,Tom Becker,Retail 
+ORD-10256,16/10/2026,EAST,Mechanical Keyboard,8,$640.80,10%,Priya Shah,Retail 
+ORD-10368,2026-08-19,S.,Laptop Stand ,10,USD 450.00,,Tom Becker,Retail
+ORD-10093,16-Jun-26,east ,Noise-Cancelling Headphones  ,10,1341.00,10%,,Retail 
+ORD-10306,16-Sep-26,N.,Monitor 27in,8,"1,832.00",,Tom Becker,Retail 
+ORD-10020,2026-09-07,S.,Laptop Stand,4,180.00,,James Okafor,Retail 
+ORD-10447,13-Apr-26,east ,Mechanical Keyboard,5,$445.00,,Priya Shah,Retail 
+ORD-10313,01-Apr-26,N.,Laptop Stand  ,12,$540.00,,Ana Lopez,Wholesale
+ORD-10090,15/06/2026,Nrth,Wireless Mouse,3,USD 74.97,,Ana Lopez,Retail 
+ORD-10123,23/08/2026,north,USB-C Hub ,2,75.05,5%,James Okafor,Retail
+ORD-10211,2026-11-11,East,USB-C Hub ,11,434.50,,Mei Chen,online
+ORD-10231,18-Jul-26,South,Noise-Cancelling Headphones,6,804.60,10%,Priya Shah,Online
+ORD-10268,30-Aug-26,north,Monitor 27in ,11,"2,519.00",,Priya Shah,Wholesale
+ORD-10139,Sep 23 2026,South,Webcam HD ,2,119.98,,Tom Becker,Retail 
+ORD-10328,2026-01-04,N.,USB-C Hub,12,426.60,10%,Ana Lopez,online
+ORD-10074,16-Nov-26,EAST,Noise-Cancelling Headphones  ,11,1639.00,,Tom Becker,Wholesale
+ORD-10106,Aug 12 2026,W.,Noise-Cancelling Headphones ,9,"$1,341.00",,,Online
+ORD-10065,Feb 16 2026,east ,Monitor 27in,6,"1,305.30",5%,James Okafor,Wholesale
+ORD-10355,25/07/2026,Nrth,Webcam HD  ,,647.89,10%,Mei Chen,Retail 
+ORD-10244,Aug 11 2026,EAST,Laptop Stand ,4,180.00,,Tom Becker,Retail
+ORD-10396,2026-10-30,South,Webcam HD,1,59.99,,,Online
+ORD-10473,2026-09-24,east ,Desk Lamp,11,352.00,,Mei Chen,Online
+ORD-10414,2026-02-04,East,Noise-Cancelling Headphones ,11,USD 1639.00,,James Okafor,Retail 
+ORD-10356,Sep 22 2026,north,Mechanical Keyboard,10,890.00,,James Okafor,Wholesale
+ORD-10214,16/08/2026,N.,Monitor 27in,3,687.00,,James Okafor,Retail 
+ORD-10146,2026-09-11,Nrth,Monitor 27in,5,"1,030.50",10%,Ana Lopez,Online
+ORD-10455,2026-08-11,S.,Desk Lamp  ,9,USD 288.00,,Priya Shah,online
+ORD-10412,06/06/2026,east ,Monitor 27in,8,"1,832.00",,Mei Chen,Retail
+ORD-10334,2026-10-18,south,Desk Lamp,6,USD 182.40,5%,Ana Lopez,Retail
+ORD-10362,10/06/2026,east ,Desk Lamp,4,$115.20,10%,Tom Becker,Wholesale
+ORD-10046,16/01/2026,South,Mechanical Keyboard  ,4,$356.00,,Ana Lopez,Wholesale
+ORD-10092,2026-08-07,N.,USB-C Hub,8,300.20,5%,Mei Chen,Retail 
+ORD-10462,06/08/2026,south,Monitor 27in,7,"$1,603.00",,Ana Lopez,online
+ORD-10004,2026-01-23,W.,Monitor 27in ,9,"2,061.00",,,Online
+ORD-10042,Jan 11 2026,EAST,Noise-Cancelling Headphones  ,8,"$1,192.00",,Ana Lopez,online
+ORD-10250,2026-03-28,west,Noise-Cancelling Headphones  ,12,"$1,698.60",5%,Ana Lopez,Wholesale
+ORD-10451,09-Mar-26,N.,USB-C Hub  ,12,$450.30,5%,Mei Chen,Wholesale
+ORD-10009,2026-02-26,west,Laptop Stand  ,11,USD 495.00,,Mei Chen,Online
+ORD-10081,08/06/2026,East,Monitor 27in ,1,USD 206.10,10%,Tom Becker,Retail 
+ORD-10399,2026-02-24,West,Desk Lamp,11,334.40,5%,Mei Chen,Retail 
+ORD-10193,2026-07-14,South,USB-C Hub ,10,$395.00,,Ana Lopez,Wholesale
+ORD-10314,Aug 20 2026,east ,Laptop Stand,3,128.25,5%,,Retail
+ORD-10324,2026-07-15,east ,USB-C Hub ,7,USD 276.50,,Ana Lopez,Retail
+ORD-10434,2026-10-21,East,Laptop Stand ,8,USD 324.00,10%,James Okafor,Retail 
+ORD-10406,Jan 06 2026,north,Noise-Cancelling Headphones ,1,$149.00,,,online
+ORD-10052,12/10/2026,Nrth,Wireless Mouse  ,9,$224.91,,,online
+ORD-10069,02-Mar-26,EAST,Laptop Stand  ,8,$360.00,,Mei Chen,Retail 
+ORD-10021,29/09/2026,North,Laptop Stand,1,$40.50,10%,Mei Chen,Retail
+ORD-10298,12/09/2026,East,Mechanical Keyboard,12,1014.60,5%,,online
+ORD-10474,17/08/2026,East,Desk Lamp,4,128.00,,,Retail
+ORD-10125,04/02/2026,East,Desk Lamp ,4,$128.00,,,online
+ORD-10225,2026-02-16,West,USB-C Hub,1,USD 39.50,,,Wholesale
+ORD-10085,01-Mar-26,East,Laptop Stand,1,$45.00,,Ana Lopez,Retail 
+ORD-10284,07-Apr-26,N.,Laptop Stand,9,USD 405.00,,Ana Lopez,online
+ORD-10190,16/10/2026,north,Wireless Mouse  ,3,74.97,,Tom Becker,Retail 
+ORD-10357,2026-07-22,North,Noise-Cancelling Headphones ,10,"1,490.00",,Ana Lopez,Retail
+ORD-10087,20-Feb-26,N.,Desk Lamp,9,USD 288.00,,Tom Becker,Retail 
+ORD-10213,19/08/2026,West,Wireless Mouse  ,6,USD 149.94,,James Okafor,online
+ORD-10388,16-Jun-26,north,Wireless Mouse,3,USD 74.97,,Tom Becker,Wholesale
+ORD-10073,2026-02-21,W.,Monitor 27in,2,$412.20,10%,Ana Lopez,Wholesale
+ORD-10141,Nov 13 2026,EAST,Wireless Mouse,8,USD 179.93,10%,Priya Shah,Online
+ORD-10167,2026-04-14,W.,Laptop Stand,3,USD 135.00,,Mei Chen,online
+ORD-10033,Apr 11 2026,east ,Desk Lamp,7,224.00,,,online
+ORD-10172,Aug 06 2026,West,Noise-Cancelling Headphones ,4,596.00,,,online
+ORD-10089,02/01/2026,East,Webcam HD,3,179.97,,Tom Becker,Retail 
+ORD-10304,Jul 30 2026,East,Monitor 27in,1,229.00,,,Retail 
+ORD-10024,05-Feb-26,S.,Mechanical Keyboard ,6,534.00,,Mei Chen,Wholesale
+ORD-10392,11-Oct-26,south,Laptop Stand ,2,USD 81.00,10%,,Retail 
+ORD-10110,11-Nov-26,north,Noise-Cancelling Headphones ,8,"$1,072.80",10%,James Okafor,Online
+ORD-10407,17-Aug-26,East,USB-C Hub,4,USD 150.10,5%,Priya Shah,Retail 
+ORD-10255,Mar 30 2026,east ,Laptop Stand,4,162.00,10%,Mei Chen,Retail
+ORD-10429,23/03/2026,N.,Noise-Cancelling Headphones,9,"$1,273.95",5%,,Online
+ORD-10165,02/03/2026,South,Webcam HD  ,6,323.95,10%,Mei Chen,online
+ORD-10071,05-Sep-26,west,Desk Lamp,6,$172.80,10%,Tom Becker,online
+ORD-10280,26/05/2026,South,Wireless Mouse,7,174.93,,Mei Chen,Online
+ORD-10295,2026-11-01,North,Wireless Mouse  ,11,274.89,,James Okafor,Retail
+ORD-10351,May 10 2026,east ,Webcam HD  ,9,USD 512.91,5%,Mei Chen,online
+ORD-10104,2026-02-06,west,Noise-Cancelling Headphones,12,USD 1788.00,,,online
+ORD-10062,31-Jan-26,East,Laptop Stand  ,5,USD 202.50,10%,Mei Chen,Retail 
